@@ -1,0 +1,120 @@
+= ABSTRACT
+
+Our project is an idea that has emerged to find a solution to a problem many vehicle drivers complain about. Our goal is to ensure that the driver can easily find a parking space at his destination. Thus, we eliminate stress and waste of time. But it will benefit not only drivers but also parking businesses. Parking lot businesses will both introduce themselves and fill the areas that they cannot fill through our application. In short, it is a lucrative practice for both parties.
+
+
+= INTRODUCTION
+
+Our project will initially be on the Android mobile application system. The main purpose of the project is to enable the driver to easily find a parking place where he will go, and to take an efficient turn with time and stress savings. Our project will be efficient not only for the driver but also for parking facilities. Seeing the car parks in the city where the driver is located or even in its vicinity as a list and making a reservation will pave the way for parking lots with little awareness in the environment. Known car parks, on the other hand, will not be confused in the crowd and will be able to control the vehicle entrance and exit with a certain order. User comments and ratings for car parks will greatly increase reliability.
+
+= COMPARISION WITH CURRENT TECHNOLOGIES
+
+If we need to compare our project with current technologies, there is no technology that exactly matches. There may be applications that appear similar, but our perspectives are different. We can give the ParkJet application as an example. Offers parking, valet and car wash reservations. But different from our point of view, the car parks are their own car parks and the valet companies that they have agreed with can be classified as more luxurious. Our application appeals to the public. We will make an agreement with existing parking lots and gain customers, and we will also provide easy parking services to customers in convenient ways. It will be able to list the parking lots according to their comments and points, and find the closest parking garages to the destination, which does not have high reliability. The benefit of the parking companies we will deal with is that it is an application that will guide the customer to himself and even if necessary, it will be able to make campaigns and attract customers.
+
+= MAIN FINDINGS
+
+We have stated the learning we have gained from the research we have done about the main technologies we intend to use in our project as short definitions and scopes.
+
+== 1.AUTOMATIC NUMBER-PLATE RECOGNITION
+
+Automatic license plate recognition (ANPR; see other names below) is a technology that uses optical character recognition in images to read vehicle registration plates to generate vehicle location data. Existing closed circuit television can use road rule inspection cameras or cameras specially designed for the task. ANPR is used by law enforcement agencies around the world, including checking whether a vehicle is registered or licensed. It is also used for electronic toll collection on pay-per-use roads and as a method for cataloging traffic movements, for example, by toll agencies.
+Automatic license plate recognition can be used to store images captured by cameras as well as text on the license plate, some can be configured to store a photo of the driver. Systems often use infrared lighting to allow the camera to take pictures at any time of the day or night. ANPR technology must take into account plate changes from one place to another.
+
+In mobile systems
+
+In the 1990s, significant advances in technology moved automatic license plate recognition (ANPR) systems from limited expensive, hard-to-install, fixed-based applications to simple "point and shoot" mobile applications. This has been made possible by the creation of software that runs on cheaper PC-based, non-specialist hardware and no longer needs to be given the predefined angle, direction, size and speed at which the plates will cross the camera's range. view.
+Relative speed is only one issue that affects the camera's ability to actually read a license plate. The algorithms should be able to compensate for all variables that can affect ANPR's ability to produce an accurate reading, such as time of day, weather, and angles between cameras and plates. Illumination wavelengths of a system can also have a direct impact on the resolution and accuracy of a reading under these conditions.
+
+Algorithms
+
+Steps 2, 3 and 4: The plate is normalized for brightness and contrast, and then segmented so characters are ready for OCR.
+There are seven main algorithms the software needs to describe a plate:
+
+1.Plate localization - responsible for locating and isolating the plate in the picture
+
+2.Plate orientation and sizing - compensates for the curvature of the plate and adjusts the dimensions to the required size
+
+3.Normalization - adjusts the brightness and contrast of the image
+
+4. Character segmentation - finds individual characters on plates
+
+5. Optical character recognition
+
+6. Syntactic / Geometric analysis - check characters and positions against country specific rules
+
+7. Averaging the recognized value over multiple areas / images to obtain a more reliable or confident result, especially given that any single image may contain a reflected flare of light, be partially indistinct, or have other confusing effects. Each of these subsections of the program its sophistication determines the accuracy of the system. In the third stage (normalization), some systems use edge detection
+
+== 2. COMPUTER VISION
+Basic explanation of Computer Vision beyond all media noise and glamor.
+
+"I'm not afraid of computers. I'm afraid of their lack."
+- Isaac asimov
+
+
+Computer vision has been a popular recurring term over the past decade, although its popularity has fluctuated over time from an unheard of topic to hot news. As a result of becoming a trending topic in recent years, understanding what Computer vision entails has been a bit noisy. To expand the topic of computer vision, we first need to analyze and define the components of the term ("Computer" and "Vision"). A computer can be defined as an electronic machine that can perform various operations, calculations and operations from instruction sets managed by software or hardware.
+Therefore, vision can be defined as the visual perception by seeing, more specifically, the understanding of the local environment through the illumination of objects in that environment through the visible light spectrum.
+The basic explanation that unites the binomial definitions is that Computer vision is how machines try to understand what they see in order to achieve a goal.
+We can expand the above definitions by stating that Computer Vision is the process by which a machine or system creates the understanding of visual information by invoking one or more algorithms that act on the information provided. Understanding is then translated into decisions, classifications, pattern observations, and much more.
+Translation of blended understanding is then used in applications, hardware, and software and can take many forms, such as:
+
+-Object detection: Identifying objects of interest (cats, dogs, cars) in digital images and even videos
+-Optical character recognition: Converting images of text written or typed into a format encoded by the machine
+--Fingerprint recognition: Using the pattern information of a human fingerprint to make a comparison between a fingerprint source and a target fingerprint.
+In introducing the computer vision to the masses, we need to include the approaches adopted to enable systems to reason to improve understanding and ultimately develop useful applications of Computer vision.
+There are two main strategies a Computer vision system can employ to gain insight from the information provided to it. These are bottom-up and top-down approaches.
+The bottom-up approach involves using the accumulated understanding of information to provide a better understanding of some arbitrary observations; Ultimately, all accumulated understanding leads to a solution or general understanding of the whole object of observation.
+An example of where the Bottom-up approach is used in Computer vision application is Automatic license plate recognition. This kind of implementation seems like a reasonable component of the traffic speed camera.
+Through the bottom-up approach, automatic license plate recognition (ANPR) works by passing visual information (license plate) to our computer vision system. The system continues to make some kind of understanding by identifying the edges in numbers on the plates. We move up one level from edge information and start to identify lines by connecting edges (here we can see the transfer of understanding from one level to another). After that, shapes can be created by joining the lines, and finally we observe the characters by determining the areas where the lines meet and the edges are close.
+The top-down approach applies background information to create an understanding from an observation. Background information serves as a reference guide for selecting parameters that fit a model (similar to the approach of Deep Learning techniques). This approach can be briefly summarized as the process in which an image is subdivided, and the fragmented information is understood in order to understand the whole image.
+
+== 3. CLOUD COMPUTING
+
+Cloud computing is the general name of internet-based information services that can be used at any time for computers and other devices and provide computer resources shared between users. It is the general name of the system that users can access from anywhere with the internet.
+
+Cloud computing has multiple benefits. I will mention a few of them.
+-Privacy
+- Cost savings by reducing the capital infrastructure
+-The cloud service offers scalability.
+-Instant Update
+-Saving license costs
+
+Cloud Computing service models
+- Infrastructure service (IaaS)
+-Platform service (Paas)
+-Software service (SaaS)
+
+Infrastructure service (IaaS): In this most basic cloud service model, cloud providers present their servers as physical or virtual machines.
+Platform service (Paas): In this cloud model, the user uses applications that are compatible on a specific platform (python, java, .net etc.) by taking advantage of a rich environment.
+Software service (SaaS): This cloud model allows users to run predetermined applications directly from their web browser.
+
+Cloud Types are divided into 3. These:
+-Public
+-Private
+-Hybrid
+
+Public Cloud: In Public Cloud applications, storage and other resource access are offered to users by service providers. These services are free or priced per usage. Generally, public cloud providers such as Microsoft and Google process their own infrastructure resources and can only be accessed over the internet.
+
+Private Cloud: Private Cloud is a type of cloud technology preferred by larger companies and companies whose information is more important. As an example, we can show the Hyper - V and System Center products offered by Microsoft. Since Private Cloud is the structure we set up personally, all information is under our hands. For example, government agencies can provide their computing needs using a co-founded cloud. Or, an international company can maintain the information processing needs of its branches in all countries of the world through a single cloud.
+
+Hybrid Cloud:
+Hybrid Cloud are structures that emerge from the combination of Public and Private Cloud. Private Cloud technology is used where security and privacy are more important and precaution must be kept high, but it is more logical to use Public Cloud in areas where the above security measures can be kept at a lower level. Their combination also depends on the size of the companies.
+
+
+= CONCLUSION
+
+Although we have some ideas that we plan to add to our project in the future, we will now move on to the main topic and develop a parking reservation system.
+There are two different entrances in our project, the first for drivers and the second for parking lot businesses. Drivers will be able to easily book from the listed car parks and save the time spent searching for a place and will also be a solution to traffic congestion, the parking company will be able to follow and confirm the reserve, and the parking lot owner will be able to track the number of vehicles entering and exiting during the day and the time the vehicles stay.
+
+
+= REFERENCES
+
+https://en.wikipedia.org/wiki/Automatic_number-plate_recognition#In_mobile_systems
+
+https://blog.codevist.com/bulut-bilisim-be8173a9234d
+
+https://towardsdatascience.com/introduction-to-computer-vision-b44bb4c495ab
+
+https://www.parkjet.co/
+
+ 
+
