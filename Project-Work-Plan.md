@@ -1,1 +1,1 @@
-[Work Plan](https://drive.google.com/drive/folders/1zFGlXwh30YXn-DQmUsSvjhGwVyUoXUO5)
+![Work Plan](https://drive.google.com/uc?id=1w0B8ePdXaNvE_DeywbF3skBO5TfIuSpx)
