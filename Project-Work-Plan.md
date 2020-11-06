@@ -1,1 +1,0 @@
-![Work Plan](file:///C:/Users/ezgim/OneDrive/Masa%C3%BCst%C3%BC/work_plan.jpeg)
