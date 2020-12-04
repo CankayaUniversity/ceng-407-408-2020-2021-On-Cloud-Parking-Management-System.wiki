@@ -43,3 +43,5 @@ No need for an interface for extra communication.
 ### 3.2.1	Enter Page Management Use Case 
 •	Sign Up 
 •	Exit
+
+
