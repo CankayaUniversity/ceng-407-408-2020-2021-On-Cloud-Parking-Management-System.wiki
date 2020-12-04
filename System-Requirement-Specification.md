@@ -11,4 +11,8 @@ https://tutorial.djangogirls.org/en/django_admin/
 https://tutorial.djangogirls.org/en/django/
 https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Introduction
 
+# 2.OVERALL DESCRIPTION
+
+
+
 
