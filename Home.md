@@ -8,6 +8,8 @@ On-Cloud Parking Management System
 
 [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-On-Cloud-Parking-Management-System/wiki/System-Requirement-Specification)
 
-[SRS](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-On-Cloud-Parking-Management-System/blob/main/On-Cloud%20Parking%20Management%20System_SRS%20(3).pdf)
+[Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-On-Cloud-Parking-Management-System/blob/main/SDD.pdf)
+
+[SRS (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-On-Cloud-Parking-Management-System/blob/main/On-Cloud%20Parking%20Management%20System_SRS%20(3).pdf)
 
 [Web Page](https://oncloudparkingmscom.wordpress.com/)
