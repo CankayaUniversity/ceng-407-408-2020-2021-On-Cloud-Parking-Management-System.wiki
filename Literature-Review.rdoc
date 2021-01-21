@@ -14,97 +14,176 @@ If we need to compare our project with current technologies, there is no technol
 = MAIN FINDINGS
 
 We have stated the learning we have gained from the research we have done about the main technologies we intend to use in our project as short definitions and scopes.
+== 1.DATABASES SQL AND NOSQL
+=== SQL
+POSTGRESQL
+PostgreSQL helps developers and project managers manage and store the data they use while developing software, regardless of whether they are big or small. As it is free and open source, PostgreSQL is completely adaptable, unlike many database systems. For example, if you want to determine your own data types, you can create special functions and use the database without needing to compile it again. PostgreSQL helps developers and project managers manage and store the data they use while developing software, regardless of whether they are big or small. As it is free and open source, PostgreSQL is completely adaptable, unlike many database systems. For example, if you want to specify your own data types, you can create special functions and use them without compiling the database again.
+Advantages of PostgreSQL
+Affordable, no license fees, providing you with manufacturer independence.
+You can install and distribute PostgreSQL to as many servers as you want.
+It is localized to Turkish and has Turkish support.
+It is platform independent. (http://buildfarm.postgresql.org/).
+It has high security. It has high accessibility.
+It has an expandable architecture. It can be scaled, flexible, expanded or shrunk according to each transaction and data size.
+ACID is fully compatible.
+It is easy to learn and set up. It has extensive documentation that is up-to-date, detailed, open to everyone and easy to access.
+It is easy to manage, backup, maintain and monitor.
+Error messages and log system are clear and understandable.
+Provides low downtime in planned maintenance.
+It has a safe structure that prevents making mistakes.
+PostgreSQL has a very advanced query planner.
+It has drivers for all modern programming languages.
+Supports geographic data structures and new NoSQL unstructured data types (JSON, JSONB, XML, etc.).
+Specialized open or closed code solutions can be developed using the source code.
+Powered by an active community, with developers from around the world and core developers, the community provides solutions to questions and problems with fast feedback. A new version is released almost every year with innovative and up-to-date features that make commercial products jealous.
+PostGIS
+PostGIS is a PostgreSQL extension that adds GIS capabilities to this RDBMS. Its popularity is not just because it is "free", but because it is accepted among the world's leading GIS applications. Almost every major frontend application, PostGIS, provides hooks for a PostgreSQL enabled backend.
+=== NOSQL
+MONGODB
+MongoDB is a cross platform documentation database. Stores the data in a JSON style document format. It uses internal memory to store working sets. Therefore, it has faster data access capabilities. Each record is expressed as a document in MongoDB. It is one of the most preferred NoSQL systems today in terms of driver support for many programming languages that are actively used today. Query support. While many NoSQL solutions provide access to data only through keys, MongoDB offers the opportunity to query according to the desired fields and specific ranges (range queries), as well as regular expressions. If we want to give examples of applications where Mongodb is used, Uber, Forsquere etc. We can give an example.
+MongoDB Infrastructure
+Aggregation: Collecting and grouping scattered data and taking necessary actions on them.
+Map-Reduce support: Divide, send, collect, send. Here, the data uploaded by the user to the system is divided into parts with mappers and distributed to the required areas, so that transactions are made faster and the load transferred to each area of the system is further reduced, after the necessary actions are taken by the system, these data are brought together with Reducers and transferred to the user.
+Text Search: There is a text search support in MongoDB. To do this, you can search for a string expression using the $ text function. If you ask me, this is one of the most beautiful features of mongodb, you can search and find a text whenever you want without any difficulty, you need to use the Full text search feature to do this in MsSQL in RDBMS systems, sometimes you may even have to do somersaults for this.
+Data Models: MongoDB's data retention format is different from SQL. An array can contain string and integer expression. This feature is a feature that we can consider as a difference from RDBMS systems.
+Replication: MongoDB to secure itself in case of any server error. There is a backup server next to the main server.
+Sharding support: Ability to share large-scale data between servers. We have mentioned that performance is the top priority in MongoDB, so sometimes a single server may become insufficient for us when the data reaches very large sizes, so by growing horizontally with new servers, the data is distributed to these servers and the load is reduced.
+Geospatial Queries
+MongoDB can store geospatial data as GeoJSON objects or coordinate pairs. 2 d data is kept.
 
-== 1.AUTOMATIC NUMBER-PLATE RECOGNITION
+CASSANDRA
+There are many advantages to using Cassandra. It is possible to add more hardware to support more customers and data. Therefore, it provides scalability. What's more, it can be fault tolerant and consistently usable for critical business applications. Also, it can perform terabyte data writes faster. Because Cassandra supports big data, it is possible to store structured, semi-structured and unstructured data. Also, the user can distribute data across multiple data centers. Usually we do not encounter network bottlenecks (no network bottlenecks). Data is automatically copied / duplicated on many nodes. Apache Cassandra has flexible scalability, fast linear performance, easy distributed architecture, faster queries and transaction support, faster read and write capabilities. It was originally developed for searching messages in the Inbox on Facebook and later made open source by Facebook. Distributed structure supporting multiple data centers (It can work distributed on several different servers and geographies.) * In event monitoring applications: Many entertainment and media organizations use Cassandra to track user activities based on movies, music, albums, artists or other parameters .
+* In heavy typing systems or periodic applications: Cassandra is perfect for very heavy typing systems. For example, data for each request; browser type, traffic sources, location, behavior, technology, devices, etc. in recording according to
+* In Web Analytics, Social media analytics: Cassandra is used by many social media organizations to analyze data and make recommendations to their customers.
+* In product catalogs and retail apps: One of the most popular uses of Cassandra is to display quick product catalog entries and searches.
+* Messaging: Cassandra serves as the database backbone for numerous cell phones and message providers (Facebook, Twitter) and
+* It is a database suitable for applications where data comes from different devices or sensors very quickly.
+Comparison between two NOSQL
+•	MongoDB is a free and open source cross-platform document-oriented database system. Meanwhile, Cassandra is an open source, distributed and decentralized database for managing large amounts of data.
+•	Although Cassandra is column oriented, MongoDB is document oriented.
+•	MongaseDB is written in C, C ++ and JavaScript with Cassandra, and Java in Java.
+•	Cassandra has triggers, but MongoDB has not triggers.
+•	While Cassandra uses a selectable replication factor, MongoDB uses a master-slave replication factor.
+•	While Mongo DB stores data to be stored in BSON files on the disk, Apache Cassandra Node stores data inside and data centers are made up of all nodes.
+•	In terms of performance scalability and features, Apache Cassandra can be considered the best database in case of large amount of data to process and in terms of query execution speed and optimization.
+•	The advantages of MongoDB are that complex data can be easily modeled thanks to the JSON format support provided. This provides a lot of popularity for Mongo DB compared to Cassandra. Both MongoDB and Cassandra Performance databases have greater advantages depending on the requirements, and the amount of data to handle in the application decides the choice to make.
+== 2.API s
+=== Django
+What is Django and what does it do?
+What is Django and what does it do?
+Django is an open source python web framework used to secure rapid development, pragmatic, easy-to-maintain, clean design and websites. The main purpose of Django Framework is to enable developers to focus on the new components of the application rather than spending time on previously developed components. Django has more features than most other frameworks on the market. Many difficulties are encountered with web development; Django allows users to focus on developing the necessary components for their applications.
 
-Automatic license plate recognition (ANPR; see other names below) is a technology that uses optical character recognition in images to read vehicle registration plates to generate vehicle location data. Existing closed circuit television can use road rule inspection cameras or cameras specially designed for the task. ANPR is used by law enforcement agencies around the world, including checking whether a vehicle is registered or licensed. It is also used for electronic toll collection on pay-per-use roads and as a method for cataloging traffic movements, for example, by toll agencies.
-Automatic license plate recognition can be used to store images captured by cameras as well as text on the license plate, some can be configured to store a photo of the driver. Systems often use infrared lighting to allow the camera to take pictures at any time of the day or night. ANPR technology must take into account plate changes from one place to another.
+What is Model View Template-MVT ?
+MVT is actually Model -View-Template working principle.
+Model: is the working layer that contains database operations. We model the database related to the project we will do in this layer and then use this model where we need it. Another beauty of Django is that we can create a custom database without using any SQL commands.
+View: this part is completely the business logic layer. We create a bridge between these layers by accessing the required template and model. Of course, this part is related to what we do with our Python codes.
+Template: It is the design presentation layer of the project. This layer contains functions such as how the page should be displayed according to the information it receives from View.
 
+Why should I choose Django?
+1-	Django can be installed and used easily.
+2-	It provides detailed error reports. It is easier to solve the problem easily among the errors given in detail. From this point of view, the detail in the error report is more than the PHP language.
+3-	It has an expandable management panel. When Django is installed, an admin panel of its own comes up. At first, we can develop this panel, which is very useful in basic operations, according to our wishes and desires.
+4-	Django has a template that constantly renews itself.
+5-	Django is a framework that is at a very good level in terms of security.
+What is Spring Boot?
+Spring Boot is a framework that exists to develop Spring-based applications in an easy and fast way. Thanks to Spring Boot, we get rid of some details and write only the code that works for us, and this makes it very easy for us. One of the most useful aspects of Spring Boot is that it does not require XML configuration. It minimizes time loss and allows us to easily develop the application since it allows us to do your work automatically.
+
+Why Spring Boot?	
+Spring library provides convenience to us while developing web applications with J2EE (Java 2 Enterprise Edition). Spring takes care of the routine for us at the back, providing speed, performance and ease of use. This gives us speed, simplicity of code and a strong infrastructure. It is very popular in corporate projects. Spring started to be developed in 2003. In applications developed before Spring, the layers were found in separate pieces from each other. Its development and management was very tiring. Thanks to Spring, it became possible to collect these layers under an application roof. Being module-based does not require us to add every sub-library.
+
+Advantages
+It brings us ready HTTP servers to easily develop and test your web applications.
+It shortens development times and increases productivity.
+It offers us a ready-configured option with its default configuration settings.
+It provides a plugin for us to use build tools easily.
+It is very easy to integrate pring Boot Application with other modules in Spring Ecosystem.
+Disadvantages of the Spring Boot Framework
+One of the things that users of Spring Boot do not like most is lack of control. Since Spring Boot loads extra dependencies, it can get out of control.
+The Spring Boot structure is deployed directly to Docker containers and this gives us speed in the micro services section, it is not suitable for monolithic applications as the frame is constructed to be agile and light in order to gain speed.
+Another disadvantage is; Various difficulties may be encountered when we want to update our old Spring code.
+Notable Features of Spring Boot
+To be able to create independent Spring applications.
+Starters provided to facilitate build configuration.
+Automatic configuration.
+Code generation and no need for XML configuration.
+It comes with an embedded web server (Tomcat, Jetty, Undertow).
+Customization and management is simple.
+
+
+=== Spring Boot
+
+What’s the Difference Between Spring and Spring Boot?
+It allows you to create standalone applications.
+Tomcat, Jetty, Undertow come directly embedded (there is no need to deploy their war files.)
+Provides starter POMs to simplify Maven configuration.
+Configures Spring automatically whenever possible.
+Provides production-ready features such as metrics, health checks, and externalized configuration.
+There is absolutely no code creation and requirement for XML configuration.
+Spring facilitates its dependencies, prevents version conflicts.
+An application can be run directly from the command line without a container.
+Boilerplate allows us to get rid of the stereotypes and write only the codes we need.
+How Does Spring Boot Work?
+Some may be asking yourselves how does Spring Boot have auto configurations and what does that really mean? It really comes down to three simple Spring Boot annotations that provide this feature:
+•	@SpringBootApplication
+•	@EnableAutoConfiguration
+•	@ComponentScan
+Between each one of these annotations Spring Boot is able to provide default project dependencies as well as allow for defaults to overwritten.
+@SpringBootApplication
+@SpringBootApplication is used in the entry point of the application add the class it resides in needs to have to the application main method. The annotation is needed and will provide each of the other two annotations to your Spring Boot application since the @SpringBootApplication includes both inside.
+@EnableAutoConfiguration
+The @EnableAutoConfiguration does just that it provides each of the representing class with the Automatic Configuration capability.
+@ComponentScan
+Lastly the @ComponentScan will at initialization scan all the beans and package declarations.
+Spring Starter Dependencies
+Not only does Spring Boot include annotations but it also uses Spring Starter Dependencies to ensure that your application starts with the correct dependencies and so you can hit the ground running so to speak.
+Many times, as an application grows larger it can be hard to properly configure project dependencies, the Spring Boot Starter plugins will help facilitate the dependency management. An example of a spring starter dependencies is the Spring Boot Starter web dependency.
+That can be used so that your application can have Rest Endpoints written into your application. Overall, they help streamline the development of these applications so that a team will start from a more complex point so less holes will be presented especially with larger applications.
+
+
+
+== 3.AUTOMATIC NUMBER-PLATE RECOGNITION
+
+Automatic license plate recognition (ANPR; see other names below) is a technology that uses optical character recognition in images to read vehicle registration plates to generate vehicle location data. Existing closed circuit television can use road rule inspection cameras or cameras specially designed for the task. ANPR is used by law enforcement agencies around the world, including checking whether a vehicle is registered or licensed. It is also used for electronic toll collection on pay-per-use roads and as a method for cataloging traffic movements, for example, by toll agencies. Automatic license plate recognition can be used to store images captured by cameras as well as text on the license plate, some can be configured to store a photo of the driver. Systems often use infrared lighting to allow the camera to take pictures at any time of the day or night. ANPR technology must take into account plate changes from one place to another.
 In mobile systems
-
-In the 1990s, significant advances in technology moved automatic license plate recognition (ANPR) systems from limited expensive, hard-to-install, fixed-based applications to simple "point and shoot" mobile applications. This has been made possible by the creation of software that runs on cheaper PC-based, non-specialist hardware and no longer needs to be given the predefined angle, direction, size and speed at which the plates will cross the camera's range. view.
-Relative speed is only one issue that affects the camera's ability to actually read a license plate. The algorithms should be able to compensate for all variables that can affect ANPR's ability to produce an accurate reading, such as time of day, weather, and angles between cameras and plates. Illumination wavelengths of a system can also have a direct impact on the resolution and accuracy of a reading under these conditions.
-
+In the 1990s, significant advances in technology moved automatic license plate recognition (ANPR) systems from limited expensive, hard-to-install, fixed-based applications to simple “point and shoot” mobile applications. This has been made possible by the creation of software that runs on cheaper PC-based, non-specialist hardware and no longer needs to be given the predefined angle, direction, size and speed at which the plates will cross the camera's range. view. Relative speed is only one issue that affects the camera's ability to actually read a license plate. The algorithms should be able to compensate for all variables that can affect ANPR's ability to produce an accurate reading, such as time of day, weather, and angles between cameras and plates. Illumination wavelengths of a system can also have a direct impact on the resolution and accuracy of a reading under these conditions.
 Algorithms
-
-Steps 2, 3 and 4: The plate is normalized for brightness and contrast, and then segmented so characters are ready for OCR.
-There are seven main algorithms the software needs to describe a plate:
-
+Steps 2, 3 and 4: The plate is normalized for brightness and contrast, and then segmented so characters are ready for OCR. There are seven main algorithms the software needs to describe a plate:
 1.Plate localization - responsible for locating and isolating the plate in the picture
-
 2.Plate orientation and sizing - compensates for the curvature of the plate and adjusts the dimensions to the required size
-
 3.Normalization - adjusts the brightness and contrast of the image
+1.	Character segmentation - finds individual characters on plates
+2.	Optical character recognition
+3.	Syntactic / Geometric analysis - check characters and positions against country specific rules
+4.	Averaging the recognized value over multiple areas / images to obtain a more reliable or confident result, especially given that any single image may contain a reflected flare of light, be partially indistinct, or have other confusing effects. Each of these subsections of the program its sophistication determines the accuracy of the system. In the third stage (normalization), some systems use edge detection.
 
-4. Character segmentation - finds individual characters on plates
 
-5. Optical character recognition
-
-6. Syntactic / Geometric analysis - check characters and positions against country specific rules
-
-7. Averaging the recognized value over multiple areas / images to obtain a more reliable or confident result, especially given that any single image may contain a reflected flare of light, be partially indistinct, or have other confusing effects. Each of these subsections of the program its sophistication determines the accuracy of the system. In the third stage (normalization), some systems use edge detection
-
-== 2. COMPUTER VISION
+== 4. COMPUTER VISION
 Basic explanation of Computer Vision beyond all media noise and glamor.
+“I'm not afraid of computers. I'm afraid of their lack.”
+•	Isaac asimov
+Computer vision has been a popular recurring term over the past decade, although its popularity has fluctuated over time from an unheard of topic to hot news. As a result of becoming a trending topic in recent years, understanding what Computer vision entails has been a bit noisy. To expand the topic of computer vision, we first need to analyze and define the components of the term (“Computer” and “Vision”). A computer can be defined as an electronic machine that can perform various operations, calculations and operations from instruction sets managed by software or hardware. Therefore, vision can be defined as the visual perception by seeing, more specifically, the understanding of the local environment through the illumination of objects in that environment through the visible light spectrum. The basic explanation that unites the binomial definitions is that Computer vision is how machines try to understand what they see in order to achieve a goal. We can expand the above definitions by stating that Computer Vision is the process by which a machine or system creates the understanding of visual information by invoking one or more algorithms that act on the information provided. Understanding is then translated into decisions, classifications, pattern observations, and much more. Translation of blended understanding is then used in applications, hardware, and software and can take many forms, such as:
+-Object detection: Identifying objects of interest (cats, dogs, cars) in digital images and even videos -Optical character recognition: Converting images of text written or typed into a format encoded by the machine –Fingerprint recognition: Using the pattern information of a human fingerprint to make a comparison between a fingerprint source and a target fingerprint. In introducing the computer vision to the masses, we need to include the approaches adopted to enable systems to reason to improve understanding and ultimately develop useful applications of Computer vision. There are two main strategies a Computer vision system can employ to gain insight from the information provided to it. These are bottom-up and top-down approaches. The bottom-up approach involves using the accumulated understanding of information to provide a better understanding of some arbitrary observations; Ultimately, all accumulated understanding leads to a solution or general understanding of the whole object of observation. An example of where the Bottom-up approach is used in Computer vision application is Automatic license plate recognition. This kind of implementation seems like a reasonable component of the traffic speed camera. Through the bottom-up approach, automatic license plate recognition (ANPR) works by passing visual information (license plate) to our computer vision system. The system continues to make some kind of understanding by identifying the edges in numbers on the plates. We move up one level from edge information and start to identify lines by connecting edges (here we can see the transfer of understanding from one level to another). After that, shapes can be created by joining the lines, and finally we observe the characters by determining the areas where the lines meet and the edges are close. The top-down approach applies background information to create an understanding from an observation. Background information serves as a reference guide for selecting parameters that fit a model (similar to the approach of Deep Learning techniques). This approach can be briefly summarized as the process in which an image is subdivided, and the fragmented information is understood in order to understand the whole image.
 
-"I'm not afraid of computers. I'm afraid of their lack."
-- Isaac asimov
 
-
-Computer vision has been a popular recurring term over the past decade, although its popularity has fluctuated over time from an unheard of topic to hot news. As a result of becoming a trending topic in recent years, understanding what Computer vision entails has been a bit noisy. To expand the topic of computer vision, we first need to analyze and define the components of the term ("Computer" and "Vision"). A computer can be defined as an electronic machine that can perform various operations, calculations and operations from instruction sets managed by software or hardware.
-Therefore, vision can be defined as the visual perception by seeing, more specifically, the understanding of the local environment through the illumination of objects in that environment through the visible light spectrum.
-The basic explanation that unites the binomial definitions is that Computer vision is how machines try to understand what they see in order to achieve a goal.
-We can expand the above definitions by stating that Computer Vision is the process by which a machine or system creates the understanding of visual information by invoking one or more algorithms that act on the information provided. Understanding is then translated into decisions, classifications, pattern observations, and much more.
-Translation of blended understanding is then used in applications, hardware, and software and can take many forms, such as:
-
--Object detection: Identifying objects of interest (cats, dogs, cars) in digital images and even videos
--Optical character recognition: Converting images of text written or typed into a format encoded by the machine
---Fingerprint recognition: Using the pattern information of a human fingerprint to make a comparison between a fingerprint source and a target fingerprint.
-In introducing the computer vision to the masses, we need to include the approaches adopted to enable systems to reason to improve understanding and ultimately develop useful applications of Computer vision.
-There are two main strategies a Computer vision system can employ to gain insight from the information provided to it. These are bottom-up and top-down approaches.
-The bottom-up approach involves using the accumulated understanding of information to provide a better understanding of some arbitrary observations; Ultimately, all accumulated understanding leads to a solution or general understanding of the whole object of observation.
-An example of where the Bottom-up approach is used in Computer vision application is Automatic license plate recognition. This kind of implementation seems like a reasonable component of the traffic speed camera.
-Through the bottom-up approach, automatic license plate recognition (ANPR) works by passing visual information (license plate) to our computer vision system. The system continues to make some kind of understanding by identifying the edges in numbers on the plates. We move up one level from edge information and start to identify lines by connecting edges (here we can see the transfer of understanding from one level to another). After that, shapes can be created by joining the lines, and finally we observe the characters by determining the areas where the lines meet and the edges are close.
-The top-down approach applies background information to create an understanding from an observation. Background information serves as a reference guide for selecting parameters that fit a model (similar to the approach of Deep Learning techniques). This approach can be briefly summarized as the process in which an image is subdivided, and the fragmented information is understood in order to understand the whole image.
-
-== 3. CLOUD COMPUTING
+== 5. CLOUD COMPUTING
 
 Cloud computing is the general name of internet-based information services that can be used at any time for computers and other devices and provide computer resources shared between users. It is the general name of the system that users can access from anywhere with the internet.
-
-Cloud computing has multiple benefits. I will mention a few of them.
--Privacy
-- Cost savings by reducing the capital infrastructure
--The cloud service offers scalability.
--Instant Update
--Saving license costs
-
+Cloud computing has multiple benefits. I will mention a few of them. -Privacy
+•	Cost savings by reducing the capital infrastructure
+-The cloud service offers scalability. -Instant Update -Saving license costs
 Cloud Computing service models
-- Infrastructure service (IaaS)
--Platform service (Paas)
--Software service (SaaS)
-
-Infrastructure service (IaaS): In this most basic cloud service model, cloud providers present their servers as physical or virtual machines.
-Platform service (Paas): In this cloud model, the user uses applications that are compatible on a specific platform (python, java, .net etc.) by taking advantage of a rich environment.
-Software service (SaaS): This cloud model allows users to run predetermined applications directly from their web browser.
-
-Cloud Types are divided into 3. These:
--Public
--Private
--Hybrid
-
+•	Infrastructure service (IaaS)
+-Platform service (Paas) -Software service (SaaS)
+Infrastructure service (IaaS): In this most basic cloud service model, cloud providers present their servers as physical or virtual machines. Platform service (Paas): In this cloud model, the user uses applications that are compatible on a specific platform (python, java, .net etc.) by taking advantage of a rich environment. Software service (SaaS): This cloud model allows users to run predetermined applications directly from their web browser.
+Cloud Types are divided into 3. These: -Public -Private -Hybrid
 Public Cloud: In Public Cloud applications, storage and other resource access are offered to users by service providers. These services are free or priced per usage. Generally, public cloud providers such as Microsoft and Google process their own infrastructure resources and can only be accessed over the internet.
-
 Private Cloud: Private Cloud is a type of cloud technology preferred by larger companies and companies whose information is more important. As an example, we can show the Hyper - V and System Center products offered by Microsoft. Since Private Cloud is the structure we set up personally, all information is under our hands. For example, government agencies can provide their computing needs using a co-founded cloud. Or, an international company can maintain the information processing needs of its branches in all countries of the world through a single cloud.
-
-Hybrid Cloud:
-Hybrid Cloud are structures that emerge from the combination of Public and Private Cloud. Private Cloud technology is used where security and privacy are more important and precaution must be kept high, but it is more logical to use Public Cloud in areas where the above security measures can be kept at a lower level. Their combination also depends on the size of the companies.
+Hybrid Cloud: Hybrid Cloud are structures that emerge from the combination of Public and Private Cloud. Private Cloud technology is used where security and privacy are more important and precaution must be kept high, but it is more logical to use Public Cloud in areas where the above security measures can be kept at a lower level. Their combination also depends on the size of the companies.
 
 
 = CONCLUSION
 
-Although we have some ideas that we plan to add to our project in the future, we will now move on to the main topic and develop a parking reservation system.
-There are two different entrances in our project, the first for drivers and the second for parking lot businesses. Drivers will be able to easily book from the listed car parks and save the time spent searching for a place and will also be a solution to traffic congestion, the parking company will be able to follow and confirm the reserve, and the parking lot owner will be able to track the number of vehicles entering and exiting during the day and the time the vehicles stay.
-
+Although we have some ideas that we plan to add to our project in the future, we will now move on to the main topic and develop a parking reservation system. There are two different entrances in our project, the first for drivers and the second for parking lot businesses. Drivers will be able to easily book from the listed car parks and save the time spent searching for a place and will also be a solution to traffic congestion, the parking company will be able to follow and confirm the reserve, and the parking lot owner will be able to track the number of vehicles entering and exiting during the day and the time the vehicles stay.
 
 = REFERENCES
 
