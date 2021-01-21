@@ -16,112 +16,144 @@ If we need to compare our project with current technologies, there is no technol
 We have stated the learning we have gained from the research we have done about the main technologies we intend to use in our project as short definitions and scopes.
 == 1.DATABASES SQL AND NOSQL
 === SQL
-POSTGRESQL
+((*POSTGRESQL*))
 PostgreSQL helps developers and project managers manage and store the data they use while developing software, regardless of whether they are big or small. As it is free and open source, PostgreSQL is completely adaptable, unlike many database systems. For example, if you want to determine your own data types, you can create special functions and use the database without needing to compile it again. PostgreSQL helps developers and project managers manage and store the data they use while developing software, regardless of whether they are big or small. As it is free and open source, PostgreSQL is completely adaptable, unlike many database systems. For example, if you want to specify your own data types, you can create special functions and use them without compiling the database again.
-Advantages of PostgreSQL
-Affordable, no license fees, providing you with manufacturer independence.
-You can install and distribute PostgreSQL to as many servers as you want.
-It is localized to Turkish and has Turkish support.
-It is platform independent. (http://buildfarm.postgresql.org/).
-It has high security. It has high accessibility.
-It has an expandable architecture. It can be scaled, flexible, expanded or shrunk according to each transaction and data size.
-ACID is fully compatible.
-It is easy to learn and set up. It has extensive documentation that is up-to-date, detailed, open to everyone and easy to access.
-It is easy to manage, backup, maintain and monitor.
-Error messages and log system are clear and understandable.
-Provides low downtime in planned maintenance.
-It has a safe structure that prevents making mistakes.
-PostgreSQL has a very advanced query planner.
-It has drivers for all modern programming languages.
-Supports geographic data structures and new NoSQL unstructured data types (JSON, JSONB, XML, etc.).
-Specialized open or closed code solutions can be developed using the source code.
-Powered by an active community, with developers from around the world and core developers, the community provides solutions to questions and problems with fast feedback. A new version is released almost every year with innovative and up-to-date features that make commercial products jealous.
-PostGIS
+
+Open source code: Among open source database management systems, only PostgreSQL offers enterprise class open source support. In addition, because it is completely open source, users can solve their problems and report errors with the help of large communities.
+
+Community-based: PostgreSQL is not affiliated with any company and is a platform open to all developers. Anyone who needs it can customize PostgreSQL and use it to meet their needs. The use of PostgreSQL by many global users provides convenience for the module and other tools you need. Moreover, completely free of charge ...
+
+Functions: It can be used in almost all server environments thanks to the SQL functions called Store Procedure. As with PL / SQL and Oracle, it can be used with many languages thanks to its support for PL / pgSQL, PL / Python, PL / Perl, C / C ++, and PL / R.
+
+ACID and Transaction support: PostgreSQL supports ACID (Atomicity, Consistency, Isolation, Durability).
+
+Different indexing techniques: PostgreSQL not only supports B + train index but also GIN (Generalized Inverted Index) and GiST (Generalized Search Tree) etc. It also offers indexing techniques.
+
+Flexible full-text search feature: The full-text search feature can be used when searching for strings that carry out a vector operation and a string search.
+
+Replication types: Supports various replication methods such as PostgreSQL, Streaming Replication, Slony-I and cascading.
+
+Diversified extension functions: Supports different types of techniques for geographic data storage, such as PostgreSQL, PostGIS, Key Value Store and DBLink.
+
+((*PostGIS*))
+
 PostGIS is a PostgreSQL extension that adds GIS capabilities to this RDBMS. Its popularity is not just because it is "free", but because it is accepted among the world's leading GIS applications. Almost every major frontend application, PostGIS, provides hooks for a PostgreSQL enabled backend.
 === NOSQL
-MONGODB
+((*MONGODB*))
+
 MongoDB is a cross platform documentation database. Stores the data in a JSON style document format. It uses internal memory to store working sets. Therefore, it has faster data access capabilities. Each record is expressed as a document in MongoDB. It is one of the most preferred NoSQL systems today in terms of driver support for many programming languages that are actively used today. Query support. While many NoSQL solutions provide access to data only through keys, MongoDB offers the opportunity to query according to the desired fields and specific ranges (range queries), as well as regular expressions. If we want to give examples of applications where Mongodb is used, Uber, Forsquere etc. We can give an example.
-MongoDB Infrastructure
+
+((*MongoDB Infrastructure*))
 Aggregation: Collecting and grouping scattered data and taking necessary actions on them.
+
 Map-Reduce support: Divide, send, collect, send. Here, the data uploaded by the user to the system is divided into parts with mappers and distributed to the required areas, so that transactions are made faster and the load transferred to each area of the system is further reduced, after the necessary actions are taken by the system, these data are brought together with Reducers and transferred to the user.
+
 Text Search: There is a text search support in MongoDB. To do this, you can search for a string expression using the $ text function. If you ask me, this is one of the most beautiful features of mongodb, you can search and find a text whenever you want without any difficulty, you need to use the Full text search feature to do this in MsSQL in RDBMS systems, sometimes you may even have to do somersaults for this.
+
 Data Models: MongoDB's data retention format is different from SQL. An array can contain string and integer expression. This feature is a feature that we can consider as a difference from RDBMS systems.
+
 Replication: MongoDB to secure itself in case of any server error. There is a backup server next to the main server.
 Sharding support: Ability to share large-scale data between servers. We have mentioned that performance is the top priority in MongoDB, so sometimes a single server may become insufficient for us when the data reaches very large sizes, so by growing horizontally with new servers, the data is distributed to these servers and the load is reduced.
-Geospatial Queries
-MongoDB can store geospatial data as GeoJSON objects or coordinate pairs. 2 d data is kept.
 
-CASSANDRA
-There are many advantages to using Cassandra. It is possible to add more hardware to support more customers and data. Therefore, it provides scalability. What's more, it can be fault tolerant and consistently usable for critical business applications. Also, it can perform terabyte data writes faster. Because Cassandra supports big data, it is possible to store structured, semi-structured and unstructured data. Also, the user can distribute data across multiple data centers. Usually we do not encounter network bottlenecks (no network bottlenecks). Data is automatically copied / duplicated on many nodes. Apache Cassandra has flexible scalability, fast linear performance, easy distributed architecture, faster queries and transaction support, faster read and write capabilities. It was originally developed for searching messages in the Inbox on Facebook and later made open source by Facebook. Distributed structure supporting multiple data centers (It can work distributed on several different servers and geographies.) * In event monitoring applications: Many entertainment and media organizations use Cassandra to track user activities based on movies, music, albums, artists or other parameters .
-* In heavy typing systems or periodic applications: Cassandra is perfect for very heavy typing systems. For example, data for each request; browser type, traffic sources, location, behavior, technology, devices, etc. in recording according to
-* In Web Analytics, Social media analytics: Cassandra is used by many social media organizations to analyze data and make recommendations to their customers.
-* In product catalogs and retail apps: One of the most popular uses of Cassandra is to display quick product catalog entries and searches.
-* Messaging: Cassandra serves as the database backbone for numerous cell phones and message providers (Facebook, Twitter) and
-* It is a database suitable for applications where data comes from different devices or sensors very quickly.
+((*Geospatial Queries*))
+
+In MongoDB, you can store geospatial data as GeoJSON objects or legacy coordinate pairs. 2 d data is kept.
+
+((*CASSANDRA*))
+There are many advantages to using Cassandra. It is possible to add more hardware to support more customers and data. Therefore, it provides scalability. What's more, it can be fault tolerant and consistently usable for critical business applications. Also, it can perform terabyte data writes faster. Because Cassandra supports big data, it is possible to store structured, semi-structured and unstructured data. Also, the user can distribute data across multiple data centers. Usually we do not encounter network bottlenecks (no network bottlenecks). Data is automatically copied / duplicated on many nodes. Apache Cassandra has flexible scalability, fast linear performance, easy distributed architecture, faster queries and transaction support, faster read and write capabilities. It was originally developed for searching messages in the Inbox on Facebook and later made open source by Facebook. Distributed structure supporting multiple data centers (It can work distributed on several different servers and geographies.) 
+* * In event monitoring applications: Many entertainment and media organizations use Cassandra to track user activities based on movies, music, albums, artists or other parameters .
+
+* * In heavy typing systems or periodic applications: Cassandra is perfect for very heavy typing systems. For example, data for each request; browser type, traffic sources, location, behavior, technology, devices, etc. in recording according to.
+
+* * In Web Analytics, Social media analytics: Cassandra is used by many social media organizations to analyze data and make recommendations to their customers.
+
+* * In product catalogs and retail apps: One of the most popular uses of Cassandra is to display quick product catalog entries and searches.
+
+* * Messaging: Cassandra serves as the database backbone for numerous cell phones and message providers (Facebook, Twitter) and
+
+* * It is a database suitable for applications where data comes from different devices or sensors very quickly.
 Comparison between two NOSQL
-•	MongoDB is a free and open source cross-platform document-oriented database system. Meanwhile, Cassandra is an open source, distributed and decentralized database for managing large amounts of data.
-•	Although Cassandra is column oriented, MongoDB is document oriented.
-•	MongaseDB is written in C, C ++ and JavaScript with Cassandra, and Java in Java.
-•	Cassandra has triggers, but MongoDB has not triggers.
-•	While Cassandra uses a selectable replication factor, MongoDB uses a master-slave replication factor.
-•	While Mongo DB stores data to be stored in BSON files on the disk, Apache Cassandra Node stores data inside and data centers are made up of all nodes.
-•	In terms of performance scalability and features, Apache Cassandra can be considered the best database in case of large amount of data to process and in terms of query execution speed and optimization.
-•	The advantages of MongoDB are that complex data can be easily modeled thanks to the JSON format support provided. This provides a lot of popularity for Mongo DB compared to Cassandra. Both MongoDB and Cassandra Performance databases have greater advantages depending on the requirements, and the amount of data to handle in the application decides the choice to make.
+* •	MongoDB is a free and open source cross-platform document-oriented database system. Meanwhile, Cassandra is an open source, distributed and decentralized database for managing large amounts of data.
+* •	Although Cassandra is column oriented, MongoDB is document oriented.
+* •	MongaseDB is written in C, C ++ and JavaScript with Cassandra, and Java in Java.
+* •	Cassandra has triggers, but MongoDB has no triggers.
+* •	While Cassandra uses a selectable replication factor, MongoDB uses a master-slave replication factor.
+* •	While Mongo DB stores data to be stored in BSON files on the disk, Apache Cassandra Node stores data inside and data centers are made up of all nodes.
+* •	In terms of performance scalability and features, Apache Cassandra can be considered the best database in case of large amount of data to process and in terms of query execution speed and optimization.
+* •	The advantages of MongoDB are that complex data can be easily modeled thanks to the JSON format support provided. This provides a lot of popularity for Mongo DB compared to Cassandra. Both MongoDB and Cassandra Performance databases have greater advantages depending on the requirements, and the amount of data to handle in the application decides the choice to make.
+
 == 2.API s
 === Django
-What is Django and what does it do?
-What is Django and what does it do?
+((*What is Django and what does it do?*))
+
 Django is an open source python web framework used to secure rapid development, pragmatic, easy-to-maintain, clean design and websites. The main purpose of Django Framework is to enable developers to focus on the new components of the application rather than spending time on previously developed components. Django has more features than most other frameworks on the market. Many difficulties are encountered with web development; Django allows users to focus on developing the necessary components for their applications.
 
-What is Model View Template-MVT ?
+((*What is Model View Template-MVT ?*))
+
 MVT is actually Model -View-Template working principle.
+
 Model: is the working layer that contains database operations. We model the database related to the project we will do in this layer and then use this model where we need it. Another beauty of Django is that we can create a custom database without using any SQL commands.
+
 View: this part is completely the business logic layer. We create a bridge between these layers by accessing the required template and model. Of course, this part is related to what we do with our Python codes.
+
 Template: It is the design presentation layer of the project. This layer contains functions such as how the page should be displayed according to the information it receives from View.
 
-Why should I choose Django?
-1-	Django can be installed and used easily.
-2-	It provides detailed error reports. It is easier to solve the problem easily among the errors given in detail. From this point of view, the detail in the error report is more than the PHP language.
-3-	It has an expandable management panel. When Django is installed, an admin panel of its own comes up. At first, we can develop this panel, which is very useful in basic operations, according to our wishes and desires.
-4-	Django has a template that constantly renews itself.
-5-	Django is a framework that is at a very good level in terms of security.
-What is Spring Boot?
-Spring Boot is a framework that exists to develop Spring-based applications in an easy and fast way. Thanks to Spring Boot, we get rid of some details and write only the code that works for us, and this makes it very easy for us. One of the most useful aspects of Spring Boot is that it does not require XML configuration. It minimizes time loss and allows us to easily develop the application since it allows us to do your work automatically.
+((*Why should I choose Django?*))
 
-Why Spring Boot?	
-Spring library provides convenience to us while developing web applications with J2EE (Java 2 Enterprise Edition). Spring takes care of the routine for us at the back, providing speed, performance and ease of use. This gives us speed, simplicity of code and a strong infrastructure. It is very popular in corporate projects. Spring started to be developed in 2003. In applications developed before Spring, the layers were found in separate pieces from each other. Its development and management was very tiring. Thanks to Spring, it became possible to collect these layers under an application roof. Being module-based does not require us to add every sub-library.
-
-Advantages
-It brings us ready HTTP servers to easily develop and test your web applications.
-It shortens development times and increases productivity.
-It offers us a ready-configured option with its default configuration settings.
-It provides a plugin for us to use build tools easily.
-It is very easy to integrate pring Boot Application with other modules in Spring Ecosystem.
-Disadvantages of the Spring Boot Framework
-One of the things that users of Spring Boot do not like most is lack of control. Since Spring Boot loads extra dependencies, it can get out of control.
-The Spring Boot structure is deployed directly to Docker containers and this gives us speed in the micro services section, it is not suitable for monolithic applications as the frame is constructed to be agile and light in order to gain speed.
-Another disadvantage is; Various difficulties may be encountered when we want to update our old Spring code.
-Notable Features of Spring Boot
-To be able to create independent Spring applications.
-Starters provided to facilitate build configuration.
-Automatic configuration.
-Code generation and no need for XML configuration.
-It comes with an embedded web server (Tomcat, Jetty, Undertow).
-Customization and management is simple.
-
-
+(1) 1-	Django can be installed and used easily.(2) 2-	It provides detailed error reports. It is easier to solve the problem easily among the errors given in detail. From this point of view, the detail in the error report is more than the PHP language.(3) 3-	It has an expandable management panel. When Django is installed, an admin panel of its own comes up. At first, we can develop this panel, which is very useful in basic operations, according to our wishes and desires.(4) 4-	Django has a template that constantly renews itself.(5) 5-	Django is a framework that is at a very good level in terms of security.
 === Spring Boot
+((*What is Spring Boot?*))
 
-What’s the Difference Between Spring and Spring Boot?
-It allows you to create standalone applications.
-Tomcat, Jetty, Undertow come directly embedded (there is no need to deploy their war files.)
-Provides starter POMs to simplify Maven configuration.
-Configures Spring automatically whenever possible.
-Provides production-ready features such as metrics, health checks, and externalized configuration.
-There is absolutely no code creation and requirement for XML configuration.
-Spring facilitates its dependencies, prevents version conflicts.
-An application can be run directly from the command line without a container.
-Boilerplate allows us to get rid of the stereotypes and write only the codes we need.
+Spring Boot provides a good platform for Java developers to develop a stand-alone and production-grade spring application that you can just run. You can get started with minimum configurations without the need for an entire Spring configuration setup.
+
+((*Why Spring Boot?*))
+
+You can choose Spring Boot because of the features and benefits it offers as given here −
+* •	It provides a flexible way to configure Java Beans, XML configurations, and Database Transactions.
+* •	It provides a powerful batch processing and manages REST endpoints.
+* •	In Spring Boot, everything is auto configured; no manual configurations are needed.
+* •	It offers annotation-based spring application
+* •	Eases dependency management
+* •	It includes Embedded Servlet Container
+
+((*Advantages*))
+
+Micro services offers the following advantages to its developers 
+
+* •	Reduces development time and increases the overall productivity of the development team.
+* •	Helps you autoconfigure all components for a production-grade Spring application.
+* •	Makes it easier for developers to create and test Java-based applications by providing a default setup for unit and integration tests.
+* •	Avoids writing lots of boilerplate code, annotations, and XML configuration.
+* •	Comes with embedded HTTP servers like Tomcat or Jetty to test web applications.
+* •	Adds many plugins that developers can use to work with embedded and in-memory databases easily. Spring allows you to easily connect with database and queue services like Oracle, PostgreSQL, MySQL, MongoDB, Redis, Solr, ElasticSearch, Rabbit MQ, ActiveMQ, and many more.
+* •	Allows admin support—meaning you can manage via remote access to the application.
+
+((*Disadvantages of the Spring Boot Framework*))
+
+The main struggle for many developers when using Spring Boot is the lack of control you have. The opinionated style installs many extra dependencies it assumes you’ll need. By installing all these extra dependencies (which sometimes go unused), the deployment binary size can become very large.
+
+Next, The Spring Boot artifact can be directly deployed into Docker containers. This is great for quickly creating microservices. However, some developers argue that since the framework has been built to be agile and lightweight, it should therefore not be used for monolithic applications.
+
+Last on the list of disadvantages is this: when you want to upgrade your legacy Spring code, it can be quite a struggle. Spring Boot tries to meet such use cases by providing several different tools, like a CLI tool that helps you with migrating your legacy code.
+
+((*Notable Features of Spring Boot*))
+
+(1) 1.	Autoconfiguration: Developers can automatically configure their Spring application. However, Spring Boot is also capable of changing the configuration based on the dependencies you list. For example, when you list “MySQL” as a dependency, it will configure your Spring application with the “MySQL connector” included. And if you want to add a custom configuration, you can create a class that overrides the default configuration for your “MySQL connector”.(2) 2.	Standalone: There’s no need to deploy your application to a web server. You simply enter the run command to start the application.(3) 3.	Opinionated: On the official page, we find that Spring Boot decides for you which defaults to use for the configuration. Also, it decides which packages to install for the dependencies you require. For example, if you include the Spring Boot starter “pom” for “JPA”, it will autoconfigure an in-memory database, a hibernate entity manager, and a simple data source. This is an example of an opinionated default configuration that you can override. While some developers might feel this is too opinionated, Spring Boot’s opinionated setup helps developers
+
+((*What’s the Difference Between Spring and Spring Boot?*))
+
+As I said at the start of this post, understanding the differences between both Spring and Spring Boot is crucial for deciding whether to use this framework or not. Therefore, we should make the differences between both clear.
+First, let’s talk about how they work together. 
+Spring Boot is built on top of the Spring framework, and it comes with many dependencies that can be plugged into the Spring application. Some examples are Spring Kafka, Spring LDAP, Spring Web Services, and Spring Security. However, developers have to configure each building brick themselves using a lot of XML configuration files or annotations.
+Now, how do they differ? 
+Well, the Spring framework focuses on providing flexibility through its dependency injection feature. It helps to inject the required dependencies quickly but also to develop your application in a loosely coupled fashion. Some other benefits include:
+•	A lightweight framework.
+•	Helps with loose coupling dependencies and testability. The modular architecture allows you to pick the parts you need and isolate them.
+•	Has support for both XML and annotation configuration.
+•	Provides abstraction on ORM software to develop the ORM persistence logic.
+•	Compatible with many middleware services.
+•	Supports the JDBC framework, which improves productivity and reduces errors.
+Spring Boot, on the other hand, is focused on shortening the code length and providing you with an easy way to run your Spring application.
 How Does Spring Boot Work?
 Some may be asking yourselves how does Spring Boot have auto configurations and what does that really mean? It really comes down to three simple Spring Boot annotations that provide this feature:
 •	@SpringBootApplication
