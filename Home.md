@@ -1,6 +1,11 @@
-On-Cloud Parking Management System
+## On-Cloud Parking Management System
+### Group Members
+### Ezgi Taşcı 201611056
+### Gözde Gür 201611027
+### Berke Erdem 201611019
+### Emrecan Soyuer 201611049
 
-[Group Members](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-On-Cloud-Parking-Management-System/wiki/Group-Members)
+
 
 [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-On-Cloud-Parking-Management-System/wiki/Project-Work-Plan)
 
